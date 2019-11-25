@@ -1,5 +1,5 @@
 <?php
-namespace R2Soft\R2Database\Models;
+namespace R2Soft\Database\Models;
 
 
 

@@ -30,7 +30,7 @@
     },
     "autoload": {
         "psr-4": {
-            "R2Soft\\R2Database\\": "src/Database/"
+            "R2Soft\\Database\\": "src/Database/"
 
         }
     }

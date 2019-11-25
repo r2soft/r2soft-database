@@ -1,25 +1,25 @@
 <?php
 
 
-namespace R2Soft\R2Database\Tests;
+namespace R2Soft\Database\Tests;
 
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\ModelNotFoundException;
-use R2Soft\R2Database\Contracts\CriteriaCollection;
-use R2soft\R2Database\Criteria\FindByDescription;
-use R2soft\R2Database\Criteria\FindByName;
-use R2soft\R2Database\Criteria\FindByNameAndDescription;
-use R2soft\R2Database\Criteria\OrderDescById;
-use R2soft\R2Database\Criteria\OrderDescByName;
-use R2Soft\R2Database\Models\Category;
-use R2Soft\R2Database\Repository\CategoryRepository;
-use R2Soft\R2Database\Contracts\CriteriaInterface;
+use R2Soft\Database\Contracts\CriteriaCollection;
+use R2Soft\Database\Criteria\FindByDescription;
+use R2Soft\Database\Criteria\FindByName;
+use R2Soft\Database\Criteria\FindByNameAndDescription;
+use R2Soft\Database\Criteria\OrderDescById;
+use R2Soft\Database\Criteria\OrderDescByName;
+use R2Soft\Database\Models\Category;
+use R2Soft\Database\Repository\CategoryRepository;
+use R2Soft\Database\Contracts\CriteriaInterface;
 use Mockery as m;
 
 class CategoryRepositoryCriteriaTest extends AbstractTestCase
 {
     /**
-     * @var \R2Soft\R2Database\Repository\CategoryRepository
+     * @var \R2Soft\Database\Repository\CategoryRepository
      */
     private $repository;
 

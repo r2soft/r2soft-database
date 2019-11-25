@@ -1,10 +1,10 @@
 <?php
 
 
-namespace R2Soft\R2Database\Tests;
+namespace R2Soft\Database\Tests;
 
-use R2Soft\R2Database\Contracts\RepositoryInterface;
-use R2Soft\R2Database\Models\Category;
+use R2Soft\Database\Contracts\RepositoryInterface;
+use R2Soft\Database\Models\Category;
 use Illuminate\Database\Query\Builder;
 use Mockery as m;
 

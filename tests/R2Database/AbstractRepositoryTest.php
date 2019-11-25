@@ -1,7 +1,7 @@
 <?php
 
 
-namespace R2Soft\R2Database\Tests;
+namespace R2Soft\Database\Tests;
 
 
 use AbstractTestCase;
@@ -9,10 +9,10 @@ use AbstractTestCase;
 use Illuminate\Database\Eloquent\ModelNotFoundException;
 use Mockery as m;
 
-use R2Soft\R2Database\AbstractRepository;
-use R2soft\R2Database\Contracts\RepositoryInterface;
+use R2Soft\Database\AbstractRepository;
+use R2Soft\Database\Contracts\RepositoryInterface;
 
-class AbstractRepositoryTest extends \R2Soft\R2Database\Tests\AbstractTestCase
+class AbstractRepositoryTest extends \R2Soft\Database\Tests\AbstractTestCase
 {
     protected $repository;
 

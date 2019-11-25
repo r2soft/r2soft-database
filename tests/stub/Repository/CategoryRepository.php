@@ -1,11 +1,11 @@
 <?php
 
 
-namespace R2Soft\R2Database\Repository;
+namespace R2Soft\Database\Repository;
 
 
-use R2Soft\R2Database\Models\Category;
-use R2Soft\R2Database\AbstractRepository;
+use R2Soft\Database\Models\Category;
+use R2Soft\Database\AbstractRepository;
 
 class CategoryRepository extends AbstractRepository
 {

@@ -1,7 +1,7 @@
 <?php
 
 
-namespace R2Soft\R2Database\Contracts;
+namespace R2Soft\Database\Contracts;
 
 interface CriteriaInterface
 {

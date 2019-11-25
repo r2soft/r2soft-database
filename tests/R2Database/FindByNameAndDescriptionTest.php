@@ -1,22 +1,22 @@
 <?php
 
 
-namespace R2Soft\R2Database\Tests;
+namespace R2Soft\Database\Tests;
 
 use Illuminate\Database\Eloquent\ModelNotFoundException;
 
 use Illuminate\Database\Eloquent\Builder;
-use R2Soft\R2Database\AbstractRepositoryTest;
-use R2Soft\R2Database\Contracts\CriteriaInterface;
-use R2soft\R2Database\Criteria\FindByNameAndDescription;
-use R2Soft\R2Database\Models\Category;
-use R2Soft\R2Database\Repository\CategoryRepository;
+use R2Soft\Database\AbstractRepositoryTest;
+use R2Soft\Database\Contracts\CriteriaInterface;
+use R2Soft\Database\Criteria\FindByNameAndDescription;
+use R2Soft\Database\Models\Category;
+use R2Soft\Database\Repository\CategoryRepository;
 
 
 class FindByNameAndDescriptionTest extends AbstractTestCase
 {
     /**
-     * @var \R2Soft\R2Database\Repository\CategoryRepository
+     * @var \R2Soft\Database\Repository\CategoryRepository
      */
     private $repository;
     /**

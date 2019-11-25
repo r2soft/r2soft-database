@@ -1,20 +1,20 @@
 <?php
 
 
-namespace R2Soft\R2Database\Tests;
+namespace R2Soft\Database\Tests;
 
 use Illuminate\Database\Eloquent\ModelNotFoundException;
 use mysql_xdevapi\Result;
-use R2Soft\R2Database\AbstractRepositoryTest;
-use R2Soft\R2Database\Tests\AbstractTestCase;
-use R2Soft\R2Database\Models\Category;
-use R2Soft\R2Database\Repository\CategoryRepository;
+use R2Soft\Database\AbstractRepositoryTest;
+use R2Soft\Database\Tests\AbstractTestCase;
+use R2Soft\Database\Models\Category;
+use R2Soft\Database\Repository\CategoryRepository;
 
 
 class CategorytRepositoryTest extends AbstractTestCase
 {
     /**
-     * @var \R2Soft\R2Database\Repository\CategoryRepository
+     * @var \R2Soft\Database\Repository\CategoryRepository
      */
     private $repository;
 

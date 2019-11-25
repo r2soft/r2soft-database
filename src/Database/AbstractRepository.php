@@ -1,11 +1,11 @@
 <?php
 
 
-namespace R2Soft\R2Database;
+namespace R2Soft\Database;
 
-use R2Soft\R2Database\Contracts\CriteriaCollection;
-use R2Soft\R2Database\Contracts\CriteriaInterface;
-use R2Soft\R2Database\Contracts\RepositoryInterface;
+use R2Soft\Database\Contracts\CriteriaCollection;
+use R2Soft\Database\Contracts\CriteriaInterface;
+use R2Soft\Database\Contracts\RepositoryInterface;
 
 abstract class AbstractRepository implements RepositoryInterface, CriteriaCollection
 {

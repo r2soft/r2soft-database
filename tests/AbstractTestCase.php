@@ -1,7 +1,7 @@
 <?php
 
 
-namespace R2Soft\R2Database\Tests;
+namespace R2Soft\Database\Tests;
 
 
 use Orchestra\Testbench\TestCase;
