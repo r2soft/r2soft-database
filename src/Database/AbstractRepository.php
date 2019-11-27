@@ -44,7 +44,6 @@ abstract class AbstractRepository implements RepositoryInterface, CriteriaCollec
         $model = $this->find($id);
         $model->update($data);
         return $model;
-
     }
 
     public function delete($id)
@@ -106,5 +105,31 @@ abstract class AbstractRepository implements RepositoryInterface, CriteriaCollec
         $this->makeModel();
         return $this;
     }
+
+    public function lists($column, $key = null)
+    {
+        // TODO: Implement lists() method.
+    }
+
+    public function pluck($column, $key = null)
+    {
+        // TODO: Implement pluck() method.
+    }
+
+    public function paginate($limit = null, $columns = ['*'])
+    {
+        // TODO: Implement paginate() method.
+    }
+
+    public function simplePaginate($limit = null, $columns = ['*'])
+    {
+        // TODO: Implement simplePaginate() method.
+    }
+
+    public function findWhere(array $where, $columns = ['*'])
+    {
+        // TODO: Implement findWhere() method.
+    }
+
 
 }
