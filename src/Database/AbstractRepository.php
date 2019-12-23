@@ -131,5 +131,10 @@ abstract class AbstractRepository implements RepositoryInterface, CriteriaCollec
         // TODO: Implement findWhere() method.
     }
 
+    public function count($id)
+    {
+        $this->applyCriteria();
+        return $this->model->count();
+    }
 
 }
