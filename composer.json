@@ -20,18 +20,17 @@
     "homepage": "https://www.r2soft.com.br/",
     "require": {
         "php": ">=7.2",
-        "illuminate/database": "^6.0"
+        "illuminate/database": "^7.0"
     },
     "require-dev": {
-        "phpunit/phpunit": "~8.0",
-        "orchestra/testbench": "^4.0",
-        "phpunit/php-code-coverage": "^7.0",
-        "mockery/mockery": "^1.2"
+        "phpunit/phpunit": "~9.0",
+        "orchestra/testbench": "^5.3",
+        "mockery/mockery": "^1.4",
+        "phpunit/php-code-coverage": "^8.0"
     },
     "autoload": {
         "psr-4": {
             "R2Soft\\Database\\": "src/Database/"
-
         }
     }
 }
