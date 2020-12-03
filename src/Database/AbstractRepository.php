@@ -116,9 +116,10 @@ abstract class AbstractRepository implements RepositoryInterface, CriteriaCollec
         // TODO: Implement pluck() method.
     }
 
-    public function paginate($limit = null, $columns = ['*'])
+    public function paginate(int $limit = 15, array $columns = ['*'])
     {
-        // TODO: Implement paginate() method.
+        $this->applyCriteria();
+        return $this->model->select($columns)->paginate($limit);
     }
 
     public function simplePaginate($limit = null, $columns = ['*'])

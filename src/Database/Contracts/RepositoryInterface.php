@@ -94,7 +94,7 @@ interface RepositoryInterface
      *
      * @return mixed
      */
-    public function paginate($limit = null, $columns = ['*']);
+    public function paginate(int $limit = 15, array $columns = ['*']);
     /**
      * Retrieve all data of repository, simple paginated
      *
