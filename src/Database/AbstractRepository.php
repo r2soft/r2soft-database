@@ -106,9 +106,10 @@ abstract class AbstractRepository implements RepositoryInterface, CriteriaCollec
         return $this;
     }
 
-    public function lists($column, $key = null)
+    public function list($column, $key = null)
     {
-        // TODO: Implement lists() method.
+        $this->applyCriteria();
+        return $this->model->get([$key, $column])->toArray();
     }
 
     public function pluck($column, $key = null)

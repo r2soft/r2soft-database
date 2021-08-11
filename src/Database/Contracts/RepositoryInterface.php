@@ -74,7 +74,7 @@ interface RepositoryInterface
      *
      * @return \Illuminate\Support\Collection|array
      */
-    public function lists($column, $key = null);
+    public function list($column, $key = null);
 
     /**
      * Retrieve data array for populate field select
