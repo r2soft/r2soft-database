@@ -55,7 +55,7 @@ abstract class AbstractRepository implements RepositoryInterface, CriteriaCollec
     public function find($id, $columns = array('*'))
     {
         $this->applyCriteria();
-        return $this->model->findOrFail($id, $columns);
+        return $this->model->find($id, $columns);
     }
 
     public function findBy(String $field, $value, $columns = array('*'))
