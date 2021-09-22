@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Criteria;
+namespace R2Soft\Database\Criteria;
 
 use Illuminate\Database\Eloquent\Model;
 use R2Soft\Database\Contracts\CriteriaInterface;

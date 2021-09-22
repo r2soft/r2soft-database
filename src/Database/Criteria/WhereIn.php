@@ -1,7 +1,7 @@
 <?php
 
 
-namespace App\Criteria;
+namespace R2Soft\Database\Criteria;
 
 
 use R2Soft\Database\Contracts\CriteriaInterface;
