@@ -20,7 +20,7 @@
     "homepage": "https://www.r2soft.com.br/",
     "require": {
         "php": ">=8.2",
-        "illuminate/database": "^11.0.8"
+        "illuminate/database": "^10.0"
     },
 
     "autoload": {
